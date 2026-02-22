@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drizzle – Cinnamon Spiced Raw Honey</title>
+  <link rel="stylesheet" href="./drizzle-honey-product-page/style.css" />
+  <link rel="stylesheet" href="./Hero section/style.css" />
+  <link rel="stylesheet" href="./features/style.css" />
+  <link rel="stylesheet" href="./reviews/style.css" />
+  <link rel="stylesheet" href="./footer/footer.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">drizzle</span>
+      <nav class="nav-links">
+        <a href="#">Shop</a>
+        <a href="#">Our Story</a>
+        <a href="#">Recipes</a>
+      </nav>
+      <div class="nav-icons">
+        <button class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PRODUCT SECTION -->
+  <main class="product-page">
+
+    <!-- LEFT: Gallery -->
+    <section class="gallery-col">
+  
+  <div class="main-image-wrap">
+    <button class="gallery-arrow left" id="prevBtn" aria-label="Previous">
+      &#8592;
+    </button>
+
+    <img 
+      class="main-image" 
+      id="mainImage" 
+      src="Hero section/imgs/img1.webp" 
+      alt="Main Image"
+    />
+
+    <button class="gallery-arrow right" id="nextBtn" aria-label="Next">
+      &#8594;
+    </button>
+  </div>
+
+  <div class="thumbnails" id="thumbnails">
+
+    <button class="thumb active" data-src="Hero section/imgs/img2.webp">
+      <img src="Hero section/imgs/img2.webp" alt="Thumbnail 2" />
+    </button>
+
+    <button class="thumb" data-src="Hero section/imgs/img3.webp">
+      <img src="Hero section/imgs/img3.webp" alt="Thumbnail 3" />
+    </button>
+
+    <button class="thumb" data-src="Hero section/imgs/img4.webp">
+      <img src="Hero section/imgs/img4.webp" alt="Thumbnail 4" />
+    </button>
+    <button class="thumb" data-src="Hero section/imgs/img5.webp">
+      <img src="Hero section/imgs/img5.webp" alt="Thumbnail 5" />
+    </button>
+    <button class="thumb" data-src="Hero section/imgs/img6.webp">
+      <img src="Hero section/imgs/img6.webp" alt="Thumbnail 6" />
+    </button>
+
+  </div>
+
+</section>
+
+    <!-- RIGHT: Product Info -->
+    <section class="info-col">
+      <div class="info-card dark-card">
+        <span class="badge">BEST SELLER</span>
+        <h1 class="product-title">Cinnamon Spiced</h1>
+        <p class="product-subtitle">Raw Honey– 330g</p>
+        <p class="product-price">$15.99</p>
+        <div class="stars">
+          <span class="star-icons">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="reviews">105 reviews</span>
+        </div>
+        <p class="product-desc">
+          Drizzle Cinnamon Spiced Raw Honey is warm and inviting. Spread over toast, stir into oatmeal or yogurt or drizzle over baked brie for some sweet comfort on a chilly day.
+        </p>
+      </div>
+
+      <div class="info-card light-card">
+        <!-- Tabs -->
+        <div class="tabs">
+          <button class="tab active" data-tab="ingredients">INGREDIENTS</button>
+          <button class="tab" data-tab="ways">WAYS TO ENJOY</button>
+        </div>
+        <div class="tab-content" id="tab-ingredients">
+          <p>Raw Drizzle Honey, Organic Cinnamon, Organic Cloves, Organic Nutmeg, Organic Allspice.</p>
+        </div>
+        <div class="tab-content hidden" id="tab-ways">
+          <p>Delicious ways to enjoy Cinnamon Spiced: Stir into coffee or chai tea, create a spiked apple cider or pumpkin spiced latte, spiced vanilla cheesecake, cinnamon spiced honey and pomegranate puff pastry, candied bacon, drizzled over baked brie or apple slices, the possibilities are endless!</p>
+        </div>
+
+        <!-- Add to Bag -->
+        <div class="add-to-bag">
+          <button class="qty-btn" id="decreaseQty">−</button>
+          <button class="add-btn" id="addToBag">ADD <span id="qtyDisplay">1</span> TO BAG</button>
+          <button class="qty-btn" id="increaseQty">+</button>
+        </div>
+      </div>
+
+      <!-- Badges -->
+      <div class="badges-row">
+        <div class="badge-item">
+          <div class="badge-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 4C14 4 8 10 8 18c0 6 4 10 8 12v4h8v-4c4-2 8-6 8-12 0-8-6-14-12-14z"/><path d="M16 28c0-2 4-4 4-4s4 2 4 4"/></svg>
+          </div>
+          <span>Bee Friendly</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="20" cy="20" r="14"/><text x="20" y="16" text-anchor="middle" font-size="6" fill="currentColor" stroke="none">100%</text><text x="20" y="24" text-anchor="middle" font-size="5" fill="currentColor" stroke="none">RAW</text></svg>
+          </div>
+          <span>Unheated Unfiltered</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 6 C12 10 8 18 10 26 C14 34 26 34 30 26 C32 18 28 10 20 6Z"/></svg>
+          </div>
+          <span>All Natural</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="20" cy="20" r="14"/><line x1="13" y1="13" x2="27" y2="27" stroke-width="2"/></svg>
+          </div>
+          <span>Non GMO</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 20 h20 M20 10 v20"/><circle cx="20" cy="20" r="12"/><line x1="14" y1="14" x2="26" y2="26"/></svg>
+          </div>
+          <span>No Artificial Ingredients</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 20 Q14 8 20 8 Q26 8 32 20 Q26 32 20 32 Q14 32 8 20Z"/><line x1="14" y1="14" x2="26" y2="26" stroke-width="2"/></svg>
+          </div>
+          <span>Gluten Free</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="20" cy="20" r="13"/><text x="20" y="18" text-anchor="middle" font-size="5.5" fill="currentColor" stroke="none">COR</text><text x="20" y="26" text-anchor="middle" font-size="4" fill="currentColor" stroke="none">Certified</text></svg>
+          </div>
+          <span>Certified Kosher</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="20" cy="20" r="13"/><line x1="13" y1="13" x2="27" y2="27" stroke-width="2"/><path d="M14 20 h12"/></svg>
+          </div>
+          <span>Allergen Free</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast">Added to bag!</div>
+
+  <script src="hero.js" defer></script>
+
+  <!-- WAYS TO TRY IT SECTION -->
+  <section class="ways-section">
+    <div class="ways-inner">
+
+      <!-- LEFT: text + food image -->
+      <div class="ways-left">
+        <p class="ways-eyebrow">WAYS TO TRY IT</p>
+        <h2 class="ways-title">Baked Brie with Cinnamon Spiced Honey</h2>
+        <div class="ways-food-img">
+          <img
+            src="drizzle-honey-product-page/imgs/Drizzle-Raw-Alberta-Honey-20.jpg"
+            alt="Baked brie with cinnamon honey and walnuts"
+          />
+        </div>
+      </div>
+
+      <!-- RIGHT: portrait + text + CTA -->
+      <div class="ways-right">
+        <div class="ways-portrait">
+          <img
+            src="drizzle-honey-product-page/imgs/img2.webp"
+            alt="Person holding Drizzle honey jar"
+          />
+        </div>
+        <p class="ways-body">
+          This recipe is a superstar. Drizzle Cinnamon Spiced Honey lends a complex, aromatic sweetness to the light, earthy flavour characteristic of a high-quality brie. Add in the nutty crunch of crushed walnuts, and you've got a classic holiday appetizer that you won't be able to get enough of.
+        </p>
+        <a href="#" class="ways-btn">VIEW RECIPE</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SCROLLING TICKER -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker-track">
+      <span>DRIZZLE OVER TOAST</span>
+      <span>DRIZZLE OVER SMOOTHIES</span>
+      <span>DRIZZLE OVER YOGURT</span>
+      <span>DRIZZLE OVER ICE CREAM</span>
+      <span>DRIZZLE OVER TEA</span>
+      <span>DRIZZLE OVER PANCAKES</span>
+      <span>DRIZZLE OVER TOAST</span>
+      <span>DRIZZLE OVER SMOOTHIES</span>
+      <span>DRIZZLE OVER YOGURT</span>
+      <span>DRIZZLE OVER ICE CREAM</span>
+      <span>DRIZZLE OVER TEA</span>
+      <span>DRIZZLE OVER PANCAKES</span>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast1">Added to bag!</div>
+
+  <script src="script.js" defer></script>
+  <section class="featured-section">
+
+    <!-- Decorative botanical SVG left -->
+    <div class="botanical botanical-left" aria-hidden="true">
+      <svg viewBox="0 0 220 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M110 400 Q80 300 60 200 Q40 120 90 60" stroke="#c9a84c" stroke-width="1.2" fill="none"/>
+        <path d="M90 60 Q30 40 10 80 Q50 100 90 60Z" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <path d="M70 150 Q10 120 5 170 Q40 190 70 150Z" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <path d="M65 230 Q5 200 0 255 Q40 270 65 230Z" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <ellipse cx="90" cy="60" rx="6" ry="10" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <ellipse cx="10" cy="80" rx="5" ry="9" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <ellipse cx="40" cy="310" rx="12" ry="7" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <ellipse cx="28" cy="310" rx="6" ry="5" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <path d="M34 304 Q28 294 22 298" stroke="#c9a84c" stroke-width="0.9" fill="none"/>
+        <path d="M34 304 Q30 293 24 295" stroke="#c9a84c" stroke-width="0.9" fill="none"/>
+        <line x1="36" y1="308" x2="36" y2="312" stroke="#c9a84c" stroke-width="0.8"/>
+        <line x1="40" y1="308" x2="40" y2="312" stroke="#c9a84c" stroke-width="0.8"/>
+      </svg>
+    </div>
+
+    <!-- Decorative botanical SVG right -->
+    <div class="botanical botanical-right" aria-hidden="true">
+      <svg viewBox="0 0 220 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M110 400 Q140 300 160 200 Q180 120 130 60" stroke="#c9a84c" stroke-width="1.2" fill="none"/>
+        <path d="M130 60 Q190 40 210 80 Q170 100 130 60Z" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <path d="M150 150 Q210 120 215 170 Q180 190 150 150Z" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <path d="M155 230 Q215 200 220 255 Q180 270 155 230Z" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <ellipse cx="130" cy="60" rx="6" ry="10" stroke="#c9a84c" stroke-width="1" fill="none"/>
+        <ellipse cx="210" cy="80" rx="5" ry="9" stroke="#c9a84c" stroke-width="1" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="featured-inner">
+      <h2 class="featured-heading">FEATURED PRODUCTS</h2>
+      <div class="featured-card">
+        <div class="featured-img-wrap">
+          <img src="features/imgs/330_HotHoney_12_300x.jpg" alt="Drizzle Hot Honey jar" />
+        </div>
+        <div class="featured-meta">
+          <div class="featured-name-row">
+            <div>
+              <p class="featured-name">Hot Honey</p>
+              <p class="featured-sub">Raw Honey – 330g</p>
+            </div>
+            <p class="featured-price">$13.99</p>
+          </div>
+          <button class="featured-atb">ADD TO BAG</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFESTYLE SPLIT SECTION -->
+  <section class="lifestyle-section">
+    <div class="lifestyle-left">
+      <!-- intentionally empty dark panel on wide screens -->
+    </div>
+    <div class="lifestyle-image">
+      <img
+        src="features/imgs/image_2_1400x.webp"
+        alt="Avocado toast with honey drizzle"
+      />
+    </div>
+  </section>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast2">Added to bag!</div>
+  <div class="reviews-summary-wide">
+      <div class="summary-left">
+        <div class="summary-stars">
+          <span class="star-icons gold">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <a href="#" class="summary-score">4.92 out of 5</a>
+        </div>
+        <p class="summary-based">Based on 105 reviews <span class="verified-check">&#10003;</span></p>
+      </div>
+      <div class="summary-bars">
+        <div class="bar-row"><span class="bar-stars gold">&#9733;&#9733;&#9733;&#9733;&#9733;</span><div class="bar-track"><div class="bar-fill" style="width:96%"></div></div><span class="bar-count">101</span></div>
+        <div class="bar-row"><span class="bar-stars gold">&#9733;&#9733;&#9733;&#9733;<span class="empty">&#9733;</span></span><div class="bar-track"><div class="bar-fill thin" style="width:2%"></div></div><span class="bar-count">2</span></div>
+        <div class="bar-row"><span class="bar-stars gold">&#9733;&#9733;&#9733;<span class="empty">&#9733;&#9733;</span></span><div class="bar-track"><div class="bar-fill thin" style="width:1%"></div></div><span class="bar-count">1</span></div>
+        <div class="bar-row"><span class="bar-stars gold">&#9733;&#9733;<span class="empty">&#9733;&#9733;&#9733;</span></span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span class="bar-count">0</span></div>
+        <div class="bar-row"><span class="bar-stars gold">&#9733;<span class="empty">&#9733;&#9733;&#9733;&#9733;</span></span><div class="bar-track"><div class="bar-fill thin" style="width:1%"></div></div><span class="bar-count">1</span></div>
+      </div>
+      <div class="summary-right">
+        <button class="write-btn">Write a review</button>
+      </div>
+    </div>
+
+    <!-- MOBILE/TABLET: stacked summary -->
+    <div class="reviews-summary-narrow">
+      <div class="summary-stars">
+        <span class="star-icons gold">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <a href="#" class="summary-score">4.92 out of 5</a>
+      </div>
+      <p class="summary-based">Based on 105 reviews <span class="verified-check">&#10003;</span></p>
+      <div class="summary-bars">
+        <div class="bar-row"><span class="bar-stars gold">&#9733;&#9733;&#9733;&#9733;&#9733;</span><div class="bar-track"><div class="bar-fill" style="width:96%"></div></div><span class="bar-count">101</span></div>
+        <div class="bar-row"><span class="bar-stars gold">&#9733;&#9733;&#9733;&#9733;<span class="empty">&#9733;</span></span><div class="bar-track"><div class="bar-fill thin" style="width:2%"></div></div><span class="bar-count">2</span></div>
+        <div class="bar-row"><span class="bar-stars gold">&#9733;&#9733;&#9733;<span class="empty">&#9733;&#9733;</span></span><div class="bar-track"><div class="bar-fill thin" style="width:1%"></div></div><span class="bar-count">1</span></div>
+        <div class="bar-row"><span class="bar-stars gold">&#9733;&#9733;<span class="empty">&#9733;&#9733;&#9733;</span></span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span class="bar-count">0</span></div>
+        <div class="bar-row"><span class="bar-stars gold">&#9733;<span class="empty">&#9733;&#9733;&#9733;&#9733;</span></span><div class="bar-track"><div class="bar-fill thin" style="width:1%"></div></div><span class="bar-count">1</span></div>
+      </div>
+      <button class="write-btn full-width">Write a review</button>
+    </div>
+  </div>
+
+  <hr class="reviews-divider" />
+
+  <!-- TRUST BADGES -->
+  <div class="trust-badges">
+    <div class="trust-badge">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="46" stroke="#c9a84c" stroke-width="1.5"/>
+        <path d="M50 12 Q30 20 20 38 Q18 55 30 68 Q40 80 50 85 Q60 80 70 68 Q82 55 80 38 Q70 20 50 12Z" stroke="#c9a84c" stroke-width="1.2" fill="none"/>
+        <text x="50" y="44" text-anchor="middle" font-size="7" fill="#c9a84c" font-family="Montserrat,sans-serif" font-weight="700" letter-spacing="1">GOLD</text>
+        <text x="50" y="54" text-anchor="middle" font-size="6.5" fill="#c9a84c" font-family="Montserrat,sans-serif" font-weight="700" letter-spacing="0.5">AUTHENTICITY</text>
+        <text x="50" y="68" text-anchor="middle" font-size="14" fill="#c9a84c" font-family="Montserrat,sans-serif" font-weight="700">95.7</text>
+      </svg>
+    </div>
+    <div class="trust-badge">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="46" stroke="#c9a84c" stroke-width="1.5"/>
+        <polygon points="50,20 56,40 76,40 60,52 66,72 50,60 34,72 40,52 24,40 44,40" stroke="#c9a84c" stroke-width="1.2" fill="none"/>
+        <text x="50" y="78" text-anchor="middle" font-size="7" fill="#c9a84c" font-family="Montserrat,sans-serif" font-weight="700" letter-spacing="1">GOLD</text>
+        <text x="50" y="87" text-anchor="middle" font-size="6" fill="#c9a84c" font-family="Montserrat,sans-serif" font-weight="700" letter-spacing="0.5">TRANSPARENCY</text>
+      </svg>
+    </div>
+    <p class="trust-verified"><a href="#">Verified <span class="verified-check">&#10003;</span></a></p>
+  </div>
+
+  <hr class="reviews-divider" />
+
+  <!-- SORT -->
+  <div class="reviews-sort">
+    <label for="sortSelect">Most Recent</label>
+    <select id="sortSelect" class="sort-select">
+      <option>Most Recent</option>
+      <option>Highest Rated</option>
+      <option>Lowest Rated</option>
+    </select>
+  </div>
+
+  <!-- REVIEW LIST -->
+  <div class="reviews-list" id="reviewsList">
+
+    <div class="review-item">
+      <div class="review-top">
+        <div class="review-stars"><span class="gold">&#9733;</span><span class="empty">&#9733;&#9733;&#9733;&#9733;</span></div>
+        <span class="review-date">08/21/2025</span>
+      </div>
+      <div class="reviewer">
+        <div class="reviewer-avatar"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="6" stroke="#555" stroke-width="1.5"/><path d="M4 28 Q4 20 16 20 Q28 20 28 28" stroke="#555" stroke-width="1.5" fill="none"/></svg><span class="verified-shop">&#10003;</span></div>
+        <span class="reviewer-name">Candice</span>
+        <span class="reviewer-badge shop">Verified by shop</span>
+      </div>
+      <p class="review-body">Flavours were too overpowering for me. I much prefew the white and golden honey!</p>
+    </div>
+
+    <div class="review-item">
+      <div class="review-top">
+        <div class="review-stars gold">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <span class="review-date">02/10/2025</span>
+      </div>
+      <div class="reviewer">
+        <div class="reviewer-avatar"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="6" stroke="#555" stroke-width="1.5"/><path d="M4 28 Q4 20 16 20 Q28 20 28 28" stroke="#555" stroke-width="1.5" fill="none"/></svg><span class="verified-shop">&#10003;</span></div>
+        <span class="reviewer-name">Sonia</span>
+        <span class="reviewer-badge dark">Verified</span>
+      </div>
+      <p class="review-title">The perfect gift for the cinnamon lover in your life</p>
+      <p class="review-body">Perfectly balanced</p>
+    </div>
+
+    <div class="review-item">
+      <div class="review-top">
+        <div class="review-stars gold">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <span class="review-date">09/09/2024</span>
+      </div>
+      <div class="reviewer">
+        <div class="reviewer-avatar"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="6" stroke="#555" stroke-width="1.5"/><path d="M4 28 Q4 20 16 20 Q28 20 28 28" stroke="#555" stroke-width="1.5" fill="none"/></svg><span class="verified-shop">&#10003;</span></div>
+        <span class="reviewer-name">Barbara Cleveland</span>
+        <span class="reviewer-badge dark">Verified</span>
+      </div>
+      <p class="review-title">Fantastic!</p>
+      <p class="review-body">I was given a sample size of Drizzle-tumeric and found it a great ingredient to cook with, or to just spread on toast. I went ahead and ordered both the ginger and cinnamon and they both are very, very good.</p>
+    </div>
+
+    <div class="review-item">
+      <div class="review-top">
+        <div class="review-stars gold">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <span class="review-date">07/06/2024</span>
+      </div>
+      <div class="reviewer">
+        <div class="reviewer-avatar"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="6" stroke="#555" stroke-width="1.5"/><path d="M4 28 Q4 20 16 20 Q28 20 28 28" stroke="#555" stroke-width="1.5" fill="none"/></svg><span class="verified-shop">&#10003;</span></div>
+        <span class="reviewer-name">Gail</span>
+        <span class="reviewer-badge shop">Verified by shop</span>
+      </div>
+      <p class="review-body">Wonderful product! I love it!!</p>
+    </div>
+
+    <div class="review-item">
+      <div class="review-top">
+        <div class="review-stars gold">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <span class="review-date">04/08/2024</span>
+      </div>
+      <div class="reviewer">
+        <div class="reviewer-avatar"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="6" stroke="#555" stroke-width="1.5"/><path d="M4 28 Q4 20 16 20 Q28 20 28 28" stroke="#555" stroke-width="1.5" fill="none"/></svg><span class="verified-shop">&#10003;</span></div>
+        <span class="reviewer-name">Cynthia Currie</span>
+        <span class="reviewer-badge dark">Verified</span>
+      </div>
+      <p class="review-title">Outstandingly Delectable</p>
+      <p class="review-body">This is not my 1st order and I will continue to be a customer because you most assuredly get what you pay for. It has no comparison.</p>
+    </div>
+
+  </div>
+
+  <!-- PAGINATION -->
+  <div class="reviews-pagination">
+    <button class="page-btn active">1</button>
+    <button class="page-btn">2</button>
+    <button class="page-btn">3</button>
+    <button class="page-btn">&#8250;</button>
+    <button class="page-btn">&#187;</button>
+  </div>
+
+</section>
+
+<script src="reviews.js"></script>
+<footer class="footer">
+
+  <!-- TOP BAR: logo + bee well -->
+  <div class="footer-top">
+    <span class="footer-logo">drizzle</span>
+    <span class="footer-tagline">Bee well 🐝</span>
+  </div>
+
+  <div class="footer-divider"></div>
+
+  <!-- MAIN FOOTER BODY -->
+  <div class="footer-body">
+
+    <!-- COL 1: nav links -->
+    <nav class="footer-nav">
+      <a href="#">Our Story</a>
+      <a href="#">Sustainability</a>
+      <a href="#">Recipes</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <!-- COL 2: nav links -->
+    <nav class="footer-nav">
+      <a href="#">FAQs</a>
+      <a href="#">Careers</a>
+      <a href="#">Store Locator</a>
+      <a href="#">Wholesale &amp; Food Service</a>
+      <a href="#">Subscribe to SMS</a>
+    </nav>
+
+    <!-- COL 3: social icons -->
+    <div class="footer-social">
+      <a href="#" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="#" aria-label="Pinterest">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.428 1.808-2.428.853 0 1.267.64 1.267 1.408 0 .858-.546 2.14-.828 3.33-.236.995.499 1.806 1.476 1.806 1.771 0 3.135-1.867 3.135-4.561 0-2.384-1.714-4.052-4.159-4.052-2.833 0-4.494 2.124-4.494 4.32 0 .856.33 1.772.741 2.273a.3.3 0 01.069.285c-.075.314-.243.995-.276 1.134-.044.183-.146.222-.337.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.966-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+      </a>
+      <a href="#" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/></svg>
+      </a>
+    </div>
+
+    <!-- COL 4: B Corp badge -->
+    <div class="footer-bcorp">
+      <p class="bcorp-label">Certified</p>
+      <svg class="bcorp-svg" viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="46" stroke="#e8d5a3" stroke-width="2"/>
+        <text x="50" y="62" text-anchor="middle" font-size="38" font-weight="700" fill="#e8d5a3" font-family="Georgia,serif">B</text>
+      </svg>
+      <p class="bcorp-sub">Corporation<sup>®</sup></p>
+    </div>
+
+    <!-- COL 5: newsletter -->
+    <div class="footer-newsletter">
+      <p class="newsletter-heading">GET THE LATEST BUZZ</p>
+      <p class="newsletter-body">Sign up to our newsletter to get the latest buzz from our hive—and 10% off your first purchase.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Your e-mail" class="newsletter-input" />
+        <button class="newsletter-submit" aria-label="Subscribe">&#8594;</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <div class="footer-bottom-left">
+        <span>© 2026&nbsp;&nbsp;Drizzle Honey</span>
+        <a href="#">Terms of use</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Accessibility</a>
+        <a href="#">CCPA</a>
+      </div>
+      <div class="footer-bottom-right">
+        <span>On Shopify by VOLTAGE</span>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+<script src="footer.js" defer></script>
+
+  <script src="features.js" defer></script>
+</body>
+</html>
